@@ -1391,3 +1391,26 @@ body {
 .faq-answer {
     padding: 0 1.25rem 1rem;
 }
+
+/* ==========================================================================
+   23. Créditos e Versionamento no Rodapé
+   ========================================================================== */
+.footer__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 0.78rem;
+    color: rgba(179, 192, 181, 0.65);
+    text-align: center;
+}
+
+.footer__version {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: rgba(212, 175, 104, 0.8);
+    letter-spacing: 0.04em;
+}
