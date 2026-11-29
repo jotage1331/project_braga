@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2 — 28/11/2026
+- Substituída a seção *Perfil de Atendimento* pela nova seção *Quem é a Varos Consultoria* em layout editorial 2×2 com animação *count-up* nos números (#4)
+- Atualizada a logo da Varos (`images/logos/varos.png`) para PNG transparente em alta resolução
+
 ## v1.1 — 28/11/2026
 - Atualizado o 4º item da seção *Consultoria Independente* e simplificado o título de *Sobre mim* (#1)
 - Atualizadas as *Perguntas Frequentes (FAQ)* com as 5 novas perguntas e removido o subtítulo redundante (#2)

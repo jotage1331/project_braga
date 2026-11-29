@@ -131,7 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 5. Animação suave ao rolar a página (Scroll Reveal)
     // =========================================================================
     const revealElements = document.querySelectorAll(
-        ".section__header, .card, .step-card, .faq-item, .about__media, .about__content"
+        ".section__header, .card, .step-card, .faq-item, .about__media, .about__content, .varos-stat"
     );
 
     if ("IntersectionObserver" in window) {
@@ -182,4 +182,47 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     });
+
+    // =========================================================================
+    // 7. Animação de Contagem (Count-Up nos números da seção Varos)
+    // =========================================================================
+    const counters = document.querySelectorAll("[data-count-to]");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (counters.length > 0 && !prefersReducedMotion && "IntersectionObserver" in window) {
+        const animateCounter = (el) => {
+            const target = Number(el.dataset.countTo);
+            const prefix = el.dataset.prefix || "";
+            const suffix = el.dataset.suffix || "";
+            const duration = 2000;
+            const start = performance.now();
+
+            const tick = (now) => {
+                const progress = Math.min((now - start) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3); // ease-out suave
+                const current = Math.round(eased * target);
+                el.textContent = `${prefix}${current}${suffix}`;
+
+                if (progress < 1) {
+                    requestAnimationFrame(tick);
+                }
+            };
+
+            requestAnimationFrame(tick);
+        };
+
+        const counterObserver = new IntersectionObserver(
+            (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        obs.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.4 }
+        );
+
+        counters.forEach((counter) => counterObserver.observe(counter));
+    }
 });
