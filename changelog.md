@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.3 — 28/11/2026
+- Adicionadas micro-animações SVG na seção Varos: selo de autenticação animado em *CVM* e globo giratório em *Global* (#10)
+
 ## v1.2 — 28/11/2026
 - Substituída a seção *Perfil de Atendimento* pela nova seção *Quem é a Varos Consultoria* em layout editorial 2×2 com animação *count-up* nos números (#4)
 - Atualizada a logo da Varos (`images/logos/varos.png`) para PNG transparente em alta resolução

@@ -1494,10 +1494,8 @@ body {
     margin: 0 auto;
     gap: 2.25rem;
 }
-
 .varos-stat {
-    padding-top: 1.35rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
 }
 
 .varos-stat__value {
@@ -1522,6 +1520,7 @@ body {
     font-size: 0.95rem;
     line-height: 1.55;
     max-width: 340px;
+    margin: 0 auto;
 }
 
 .varos__cta {
@@ -1562,5 +1561,70 @@ body {
     .varos-stats {
         grid-template-columns: repeat(2, 1fr);
         gap: 2.5rem 3.5rem;
+    }
+}
+
+/* Micro-animações SVG da seção Varos (Selo CVM + Globo Global) */
+.varos-stat__value--icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.varos-icon {
+    flex-shrink: 0;
+}
+
+.varos-icon--seal {
+    opacity: 0;
+    transform: scale(0.5) rotate(-12deg);
+    transition:
+        opacity 0.45s ease 0.55s,
+        transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s;
+}
+
+.varos-stat.is-visible .varos-icon--seal {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+}
+
+.varos-seal-check {
+    stroke-dasharray: 16;
+    stroke-dashoffset: 16;
+    transition: stroke-dashoffset 0.45s ease 0.95s;
+}
+
+.varos-stat.is-visible .varos-seal-check {
+    stroke-dashoffset: 0;
+}
+
+.varos-icon--globe {
+    animation: globeSpin 14s linear infinite;
+}
+
+@keyframes globeSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .varos-icon--seal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .varos-seal-check {
+        stroke-dashoffset: 0;
+        transition: none;
+    }
+
+    .varos-icon--globe {
+        animation: none;
     }
 }
