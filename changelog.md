@@ -1,0 +1,11 @@
+# Changelog
+
+## v1.1 — 28/11/2026
+- Atualizado o 4º item da seção *Consultoria Independente* e simplificado o título de *Sobre mim* (#1)
+- Atualizadas as *Perguntas Frequentes (FAQ)* com as 5 novas perguntas e removido o subtítulo redundante (#2)
+- Atualizado o rodapé com *Parceiro Varos Consultoria*, novo texto legal, copyright `© 2026` e link de privacidade corrigido (#3)
+- Adicionado indicador de versão e créditos de desenvolvimento no rodapé (#6)
+- Adicionada logo da Varos e botões de Instagram/LinkedIn com ícones SVG no rodapé (#7)
+
+## v1.0 — 26/11/2026
+- Versão inicial da landing page com tema *Olive Green*, Hero 50/50, modal nativo de agendamento, efeito shimmer nos botões, credenciais tipográficas e página de Política de Privacidade

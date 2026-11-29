@@ -1425,3 +1425,51 @@ body {
     color: rgba(212, 175, 104, 0.8);
     letter-spacing: 0.04em;
 }
+
+/* Logo Varos e ícones de redes sociais no rodapé */
+.footer__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.footer__varos {
+    display: inline-flex;
+    align-items: center;
+}
+
+.footer__varos-logo {
+    height: 44px;
+    width: auto;
+    display: block;
+    mix-blend-mode: lighten;
+    opacity: 0.9;
+    transition: opacity 0.2s;
+}
+
+.footer__varos:hover .footer__varos-logo {
+    opacity: 1;
+}
+
+.footer__links {
+    align-items: center;
+}
+
+.footer__social {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 0.85rem;
+    color: #cbd5ce;
+    transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.footer__social:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    transform: translateY(-2px);
+}
