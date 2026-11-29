@@ -1660,3 +1660,23 @@ body {
         animation: none;
     }
 }
+/* ==========================================================================
+   25. Efeito Fade Lateral Suave na Foto do Hero
+   ========================================================================== */
+@media (min-width: 900px) {
+    .hero .hero__media {
+        position: relative;
+    }
+
+    /* Fade escuro que funde a foto no fundo verde-oliva sem corte seco */
+    .hero .hero__media::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        background:
+            linear-gradient(to right, var(--color-bg) 0%, rgba(21, 28, 22, 0.78) 14%, rgba(21, 28, 22, 0.25) 34%, transparent 55%),
+            linear-gradient(to top, rgba(21, 28, 22, 0.45) 0%, transparent 18%);
+        pointer-events: none;
+    }
+}
