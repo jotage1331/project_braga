@@ -1151,17 +1151,48 @@ body {
 /* ==========================================================================
    20. Seção CTA Final + Modal de Agendamento (<dialog>)
    ========================================================================== */
+#agendar {
+    padding: 2.5rem 0;
+}
 
-.cta-actions {
+.cta-banner {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 2rem 1.75rem;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(212, 175, 104, 0.25);
+    border-radius: var(--radius-lg);
+}
+
+.cta-banner__text h2 {
+    font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+    color: #ffffff;
+    margin-bottom: 0.35rem;
+}
+
+.cta-banner__text p {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+    .cta-banner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 2rem 2.75rem;
+    }
 }
 
 #agendar .btn--primary {
     background-color: var(--color-accent);
     color: #111612;
-    padding: 1rem 2rem;
+    padding: 0.95rem 2rem;
     font-size: 1rem;
+    flex-shrink: 0;
     box-shadow: 0 14px 32px rgba(212, 175, 104, 0.22);
 }
 
@@ -1494,6 +1525,7 @@ body {
     margin: 0 auto;
     gap: 2.25rem;
 }
+
 .varos-stat {
     text-align: center;
 }

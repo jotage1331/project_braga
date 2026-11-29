@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4 — 28/11/2026
+- Reformulada a seção de CTA inferior (`#agendar`) como faixa horizontal compacta e padronizado o botão para *"Agende uma reunião"* (#5)
+
 ## v1.3 — 28/11/2026
 - Adicionadas micro-animações SVG na seção Varos: selo de autenticação animado em *CVM* e globo giratório em *Global* (#10)
 
