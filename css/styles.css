@@ -1061,8 +1061,14 @@ body {
 }
 
 /* ==========================================================================
-   19. Seção "Como funciona na prática" (Editorial 2 Colunas — Opção 2)
+   19. Seção "Como funciona na prática" (Eyebrow no Topo + Editorial 2 Colunas)
    ========================================================================== */
+.steps__eyebrow {
+    display: block;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
 #como-funciona .section__header {
     text-align: left;
     margin: 0 0 2.5rem 0;
@@ -1115,13 +1121,18 @@ body {
     #como-funciona .container {
         display: grid;
         grid-template-columns: 0.85fr 1.15fr;
-        gap: 4rem;
+        column-gap: 4rem;
+        row-gap: 3rem;
         align-items: start;
     }
 
+    .steps__eyebrow {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
     #como-funciona .section__header {
-        position: sticky;
-        top: 110px;
+        padding-top: 2rem;
         margin-bottom: 0;
     }
 }
@@ -1660,6 +1671,7 @@ body {
         animation: none;
     }
 }
+
 /* ==========================================================================
    25. Efeito Fade Lateral Suave na Foto do Hero
    ========================================================================== */

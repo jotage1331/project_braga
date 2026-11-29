@@ -2,6 +2,7 @@
 
 ## v1.5 — 28/11/2026
 - Adicionado efeito fade lateral suave na foto do Hero (`#inicio`) integrando a imagem ao fundo verde-oliva sem corte seco (#9)
+- Centralizado o eyebrow *"Passo a Passo"* no topo de *Como funciona na prática* e alinhado o título com a etapa `01`
 
 ## v1.4 — 28/11/2026
 - Reformulada a seção de CTA inferior (`#agendar`) como faixa horizontal compacta e padronizado o botão para *"Agende uma reunião"* (#5)
