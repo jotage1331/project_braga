@@ -1468,6 +1468,12 @@ body {
     letter-spacing: 0.04em;
 }
 
+.footer__meta {
+    margin-top: 0.85rem;
+    padding-top: 0;
+    border-top: none;
+}
+
 /* Logo Varos e ícones de redes sociais no rodapé */
 .footer__brand {
     display: flex;
@@ -1691,4 +1697,229 @@ body {
             linear-gradient(to top, rgba(21, 28, 22, 0.45) 0%, transparent 18%);
         pointer-events: none;
     }
+}
+
+/* ==========================================================================
+   Issue #15: Rodapé compacto (Nome + Logo Varos abaixo)
+   ========================================================================== */
+.footer {
+    padding: 1.5rem 0 1.25rem;
+}
+
+.footer__content {
+    padding-bottom: 1rem;
+    gap: 1rem;
+}
+
+.footer__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+}
+
+.footer__varos-logo {
+    height: 18px;
+    width: auto;
+    display: block;
+}
+
+.footer__meta {
+    margin-top: 0.85rem;
+    padding-top: 0;
+}
+
+/* ==========================================================================
+   Issue #13: Fundo diferenciado da seção Varos (Halo + Textura Diagonal)
+   ========================================================================== */
+#varos {
+    position: relative;
+    overflow: hidden;
+    background-color: #101711;
+    background-image:
+        radial-gradient(ellipse 70% 55% at 50% 0%, rgba(212, 175, 104, 0.14) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 50% at 85% 100%, rgba(46, 68, 49, 0.35) 0%, transparent 70%),
+        repeating-linear-gradient(-45deg,
+            rgba(255, 255, 255, 0.022) 0px,
+            rgba(255, 255, 255, 0.022) 1px,
+            transparent 1px,
+            transparent 16px);
+    border-top: 1px solid rgba(212, 175, 104, 0.22);
+    border-bottom: 1px solid rgba(212, 175, 104, 0.22);
+}
+
+/* ==========================================================================
+   24. Ritmo Alternado: Olive Green Escuro + Papel Quente (Textura Sutil)
+   ========================================================================== */
+:root {
+  --paper-bg: #eeece6;
+  --paper-surface: #ffffff;
+  --paper-ink: #16241b;
+  --paper-muted: #4a574d;
+  --olive-deep: #16241b;
+}
+
+/* Seções claras com tom e textura sutil de papel */
+#consultoria,
+#varos,
+#depoimentos,
+#faq,
+#agendar {
+  background-color: var(--paper-bg);
+  background-image:
+    radial-gradient(rgba(22, 36, 27, 0.035) 1px, transparent 0),
+    radial-gradient(rgba(22, 36, 27, 0.02) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+  color: var(--paper-ink);
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Títulos, eyebrows e textos nas seções de papel claro */
+#consultoria h2,
+#varos h2,
+#depoimentos h2,
+#faq h2 {
+  color: var(--paper-ink);
+}
+
+#consultoria .eyebrow,
+#depoimentos .eyebrow {
+  color: #8c6d32;
+}
+
+#consultoria .section__header p,
+#varos .section__header p,
+#depoimentos .section__header p {
+  color: var(--paper-muted);
+}
+
+/* Cards brancos elevados sobre o papel */
+#consultoria .card,
+#depoimentos .card,
+#faq .faq-item {
+  background-color: var(--paper-surface);
+  border: 1px solid rgba(22, 36, 27, 0.08);
+  box-shadow: 0 10px 28px rgba(22, 36, 27, 0.07);
+}
+
+#consultoria .card--muted {
+  background-color: #f6f5f1;
+}
+
+/* Seção Varos em papel claro (inverte o logo branco para escuro) */
+#varos .varos__logo {
+  filter: invert(1) brightness(0.18);
+}
+
+#varos .varos-stat {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+#varos .varos-stat__value,
+#varos .varos-stat h3,
+#varos .varos__link {
+  color: var(--paper-ink);
+}
+
+#varos .varos-stat p {
+  color: var(--paper-muted);
+}
+
+/* Banner de CTA escuro destacando sobre o fundo de papel claro */
+#agendar .cta-banner {
+  background-color: var(--olive-deep);
+  border-radius: 20px;
+  padding: 2.5rem 2.75rem;
+  border: 1px solid rgba(212, 175, 104, 0.25);
+  box-shadow: 0 18px 40px rgba(22, 36, 27, 0.18);
+}
+
+#agendar .cta-banner h2 {
+  color: #ffffff;
+}
+
+#agendar .cta-banner p {
+  color: #c7d1c9;
+}
+
+/* Seções escuras (Sobre mim e Como funciona) em Olive Green sólido elegante */
+#sobre,
+#como-funciona {
+  background-color: var(--olive-deep);
+  background-image: none;
+}
+
+/* ==========================================================================
+   25. Seção "Como funciona na prática" Compacta + Fundo de Paisagem
+   ========================================================================== */
+#como-funciona {
+  padding: 3rem 0;
+  background-color: #16241b;
+  background-image:
+    linear-gradient(
+      90deg,
+      #16241b 0%,
+      rgba(22, 36, 27, 0.92) 48%,
+      rgba(22, 36, 27, 0.72) 68%,
+      rgba(22, 36, 27, 0.18) 100%
+    ),
+    url("../images/paisagem-etapas.jpg");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+#como-funciona .step-card {
+  border-top: none;
+  border-bottom: none;
+  padding: 0.65rem 0;
+  grid-template-columns: 56px 1fr;
+  column-gap: 1.15rem;
+}
+
+#como-funciona .step-card:last-child {
+  border-bottom: none;
+}
+
+#como-funciona .step-card__number {
+  font-size: 1.85rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+#como-funciona .step-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+#como-funciona .step-card p {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #d6dfd8;
+}
+
+@media (min-width: 900px) {
+  #como-funciona .container {
+    grid-template-columns: 0.7fr 1.15fr 0.45fr;
+    gap: 2.25rem;
+    align-items: center;
+  }
+
+  #como-funciona .section__header {
+    position: static;
+  }
+
+  #como-funciona .steps-grid {
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+    padding-left: 2.25rem;
+  }
+}
+
+#faq {
+  border-top: 1px solid rgba(22, 36, 27, 0.09);
+  padding-top: 3.5rem;
 }
