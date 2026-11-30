@@ -254,4 +254,13 @@ document.addEventListener("DOMContentLoaded", () => {
         fabObserver.observe(heroSection);
         if (ctaSection) fabObserver.observe(ctaSection);
     }
+    // Efeito glass na navbar ao rolar a página
+    const navbar = document.querySelector(".navbar");
+    if (navbar) {
+        const toggleNavbarGlass = () => {
+            navbar.classList.toggle("is-scrolled", window.scrollY > 20);
+        };
+        window.addEventListener("scroll", toggleNavbarGlass, { passive: true });
+        toggleNavbarGlass();
+    }
 });
