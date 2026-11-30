@@ -1982,9 +1982,6 @@ body {
 /* ==========================================================================
    Issue #16: Polimento Mobile (Hero com degradê + FAB centralizado)
    ========================================================================== */
-.hero__scroll-hint {
-    display: none;
-}
 
 @media (max-width: 899px) {
     .hero {
