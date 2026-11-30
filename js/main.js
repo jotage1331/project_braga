@@ -225,4 +225,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
         counters.forEach((counter) => counterObserver.observe(counter));
     }
+    // =========================================================================
+    // Botão Flutuante (FAB): aparece fora do Hero e fora da seção #agendar
+    // =========================================================================
+    const fabCta = document.getElementById("fab-cta");
+    const heroSection = document.getElementById("inicio");
+    const ctaSection = document.getElementById("agendar");
+
+    if (fabCta && heroSection && "IntersectionObserver" in window) {
+        let heroVisible = true;
+        let ctaVisible = false;
+
+        const updateFab = () => {
+            fabCta.classList.toggle("is-visible", !heroVisible && !ctaVisible);
+        };
+
+        const fabObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.target === heroSection) heroVisible = entry.isIntersecting;
+                    if (entry.target === ctaSection) ctaVisible = entry.isIntersecting;
+                });
+                updateFab();
+            },
+            { threshold: 0.15 }
+        );
+
+        fabObserver.observe(heroSection);
+        if (ctaSection) fabObserver.observe(ctaSection);
+    }
 });
