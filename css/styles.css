@@ -2035,7 +2035,7 @@ body {
         border: none;
         box-shadow: none;
         object-fit: cover;
-        object-position: center 15%;
+        object-position: center 65%;
         -webkit-mask-image: linear-gradient(to bottom,
                 transparent 0%,
                 #000 18%,
@@ -2243,7 +2243,7 @@ body {
 @media (max-width: 899px) {
     .hero {
         position: relative;
-        min-height: 92svh;
+        min-height: 78svh;
         padding: 0;
         display: flex;
         align-items: flex-end;
@@ -2271,7 +2271,9 @@ body {
         max-height: none;
         aspect-ratio: auto;
         object-fit: cover;
-        object-position: center 18%;
+        object-position: center 65%;
+        transform: scale(1.22);
+        transform-origin: center bottom;
         -webkit-mask-image: none;
         mask-image: none;
     }
