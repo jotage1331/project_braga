@@ -2252,9 +2252,14 @@ body {
     }
 
     .hero .container.hero__grid {
-        display: block;
-        width: 100%;
-        padding: 0;
+        height: 82vh;
+        min-height: 640px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        text-align: center;
+        padding: 3rem 1.5rem 3.5rem;
     }
 
     /* Foto nítida ocupando o Hero inteiro, sem mask/fade nas bordas */
@@ -2272,9 +2277,7 @@ body {
         max-height: none;
         aspect-ratio: auto;
         object-fit: cover;
-        object-position: center 65%;
-        transform: scale(1.22);
-        transform-origin: center bottom;
+        object-position: center 22%;
         -webkit-mask-image: none;
         mask-image: none;
     }
@@ -2497,6 +2500,7 @@ body {
         transition: none;
     }
 }
+
 /* ==========================================================================
    Teste Hero Full-Bleed 16:9 (Estilo Julio Lobo — Desktop)
    ========================================================================== */
@@ -2533,13 +2537,11 @@ body {
         position: absolute;
         inset: 0;
         z-index: 1;
-        background: linear-gradient(
-            to top,
-            rgba(14, 20, 15, 0.9) 0%,
-            rgba(14, 20, 15, 0.45) 40%,
-            rgba(14, 20, 15, 0.08) 72%,
-            rgba(14, 20, 15, 0.25) 100%
-        );
+        background: linear-gradient(to top,
+                rgba(14, 20, 15, 0.9) 0%,
+                rgba(14, 20, 15, 0.45) 40%,
+                rgba(14, 20, 15, 0.08) 72%,
+                rgba(14, 20, 15, 0.25) 100%);
         pointer-events: none;
     }
 
