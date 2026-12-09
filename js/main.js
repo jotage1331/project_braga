@@ -40,25 +40,61 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // =========================================================================
-    // 3. Máscara simples de WhatsApp
+    // 3. Máscara de Telefone (BR automática para +55, livre para outros DDIs)
     // =========================================================================
-    const whatsappInput = document.getElementById("whatsapp");
+    const ddiSelect = document.getElementById("ddi");
+    const telefoneInput = document.getElementById("telefone");
 
-    if (whatsappInput) {
-        whatsappInput.addEventListener("input", (event) => {
-            let digits = event.target.value.replace(/\D/g, "").slice(0, 11);
-            if (digits.length > 6) {
-                digits = digits.replace(/^(\d{2})(\d{5})(\d{0,4})/, "($1) $2-$3");
+    function formatPhone() {
+        if (!telefoneInput) return;
+        const isBrazil = !ddiSelect || ddiSelect.value === "+55";
+
+        if (isBrazil) {
+            let digits = telefoneInput.value.replace(/\D/g, "").slice(0, 11);
+            if (digits.length > 10) {
+                digits = digits.replace(/^(\d{2})(\d{5})(\d{4})/, "($1) $2-$3");
+            } else if (digits.length > 6) {
+                digits = digits.replace(/^(\d{2})(\d{4})(\d{1,4})/, "($1) $2-$3");
             } else if (digits.length > 2) {
-                digits = digits.replace(/^(\d{2})(\d{0,5})/, "($1) $2");
+                digits = digits.replace(/^(\d{2})(\d{1,4})/, "($1) $2");
             }
-            event.target.value = digits;
-        });
+            telefoneInput.value = digits;
+        } else {
+            telefoneInput.value = telefoneInput.value.replace(/[^\d\s()+-]/g, "").slice(0, 20);
+        }
+    }
+
+    if (telefoneInput) {
+        telefoneInput.addEventListener("input", formatPhone);
+    }
+    if (ddiSelect) {
+        ddiSelect.addEventListener("change", formatPhone);
     }
 
     // =========================================================================
-    // 4. Validação e Envio do Formulário
+    // 3.1 Máscara de Moeda (R$) para Patrimônio e Renda Mensal
     // =========================================================================
+    const brlFormatter = new Intl.NumberFormat("pt-BR");
+    const currencyInputs = [
+        document.getElementById("patrimonio"),
+        document.getElementById("renda_mensal"),
+    ];
+
+    currencyInputs.forEach((input) => {
+        if (!input) return;
+        input.addEventListener("input", (event) => {
+            const digits = event.target.value.replace(/\D/g, "").slice(0, 12);
+            if (!digits) {
+                event.target.value = "";
+                return;
+            }
+            const amount = Number(digits);
+            event.target.value = `R$ ${brlFormatter.format(amount)}`;
+        });
+    });
+
+    // =========================================================================
+    // 4. Validação e Envio do Formulário
     const form = document.getElementById("lead-form");
     const submitBtn = document.getElementById("submit-btn");
     const formStatus = document.getElementById("form-status");
@@ -83,12 +119,14 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const nome = form.nome.value.trim();
-            const whatsapp = form.whatsapp.value.trim();
+            const ddi = form.ddi ? form.ddi.value.trim() : "";
+            const telefone = form.telefone.value.trim();
             const email = form.email.value.trim();
             const lgpd = form.lgpd.checked;
+            const minDigits = ddi === "+55" ? 10 : 8;
 
-            if (!nome || whatsapp.replace(/\D/g, "").length < 10 || !email.includes("@")) {
-                setStatus("Por favor, preencha nome, WhatsApp e um e-mail válido.", "error");
+            if (!nome || telefone.replace(/\D/g, "").length < minDigits || !email.includes("@")) {
+                setStatus("Por favor, preencha nome, telefone e um e-mail válido.", "error");
                 return;
             }
 
@@ -110,6 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
             try {
                 const payload = new FormData(form);
                 payload.delete("website");
+                payload.set("telefone", ddi ? `${ddi} ${telefone}` : telefone);
 
                 await fetch(GOOGLE_SCRIPT_URL, {
                     method: "POST",

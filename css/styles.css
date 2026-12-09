@@ -1320,6 +1320,11 @@ body {
     background: transparent;
     border: none;
     padding: 0;
+    gap: 0.85rem;
+}
+
+.modal .form-row {
+    gap: 0.75rem;
 }
 
 .modal .lead-form label {
@@ -1329,19 +1334,52 @@ body {
 
 .modal .form-group input,
 .modal .form-group select {
-    background-color: #ffffff;
+    background-color: #f3f5f3;
     color: #151c16;
-    border: 1.5px solid #cbd5ce;
+    border: 1.5px solid #d5ddd7;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .modal .form-group input::placeholder {
-    color: #6b7b6e;
+    color: #7a887d;
 }
 
 .modal .form-group input:focus,
 .modal .form-group select:focus {
+    background-color: #ffffff;
     border-color: var(--color-accent);
     outline: 3px solid rgba(212, 175, 104, 0.25);
+}
+
+.modal .phone-field {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 0.65rem;
+}
+
+.modal .phone-field select {
+    padding: 0.85rem 0.65rem;
+    cursor: pointer;
+}
+
+.modal .input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.modal .input-with-icon__svg {
+    position: absolute;
+    left: 0.95rem;
+    color: #526055;
+    pointer-events: none;
+    flex-shrink: 0;
+}
+
+.modal .input-with-icon input {
+    padding-left: 2.75rem;
 }
 
 .modal .form-group--checkbox label {

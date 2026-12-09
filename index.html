@@ -47,7 +47,7 @@
         <div class="hero__text">
           <!-- <span class="badge"> 
             Consultor de Investimentos
-          </span> --> 
+          </span> -->
           <h1>Leonardo Braga</h1>
           <p class="hero__subtitle">
             Gestão estratégica do seu patrimônio, sem conflito de interesses.
@@ -67,8 +67,7 @@
         </div>
 
         <div class="hero__media">
-          <img src="images/hero-test-16x9.jpg" alt="Leonardo Braga — Consultor de Investimentos"
-            class="hero__photo" />
+          <img src="images/hero-test-16x9.jpg" alt="Leonardo Braga — Consultor de Investimentos" class="hero__photo" />
         </div>
 
     </section>
@@ -114,22 +113,25 @@
     <section class="section section--alt" id="sobre">
       <div class="container about-grid">
         <div class="about__media">
-          <img src="images/fundoneutro.jpeg" alt="Leonardo Braga — Consultor de Investimentos"
-            class="hero__photo" loading="lazy" />
+          <img src="images/fundoneutro.jpeg" alt="Leonardo Braga — Consultor de Investimentos" class="hero__photo"
+            loading="lazy" />
         </div>
 
         <div class="about__content">
           <h2>Sobre mim</h2>
           <p>
             <strong>Meu nome é Leonardo</strong>, sou consultor de investimentos e apaixonado pelo
-            mercado financeiro. Ao longo da minha história, atuei por <strong>5 anos como Bombeiro Militar</strong> do Estado de
-            São Paulo, experiência que marcou minha tragetória e desenvolveu minha capacidade de avaliar riscos, lidar com pressão e tomar decisões com equilibrio.
+            mercado financeiro. Ao longo da minha história, atuei por <strong>5 anos como Bombeiro Militar</strong> do
+            Estado de São Paulo, experiência que marcou minha trajetória e desenvolveu minha capacidade de avaliar
+            riscos, lidar com pressão e tomar decisões com equilíbrio.
           </p>
           <p>
-            Hoje, levo esses mesmos principios para a consultoria de investimentos, Acredito  que cada patrimônio carrega objetivos e planos de vida diferentes, 
-            e meu trabalho é ajudar cada cliente a <strong> decisões mais consicentes </strong> e construir uma estratégia alinhada para o <strong> futuro </strong> que deseja alcançar.
+            Hoje, levo esses mesmos princípios para a consultoria de investimentos. Acredito que cada patrimônio carrega
+            objetivos e planos de vida diferentes, e meu trabalho é ajudar cada cliente a tomar
+            <strong>decisões mais conscientes</strong> e construir uma estratégia alinhada para o
+            <strong>futuro</strong> que deseja alcançar.
           </p>
-          
+
 
           <div class="credentials-grid">
 
@@ -505,42 +507,68 @@
           <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
         </div>
 
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="nome" name="nome" required aria-label="Nome" placeholder="Nome"
+              autocomplete="name" />
+          </div>
+
+          <div class="form-group">
+            <div class="input-with-icon">
+              <svg class="input-with-icon__svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <input type="email" id="email" name="email" required aria-label="E-mail" placeholder="E-mail"
+                autocomplete="email" />
+            </div>
+          </div>
+        </div>
+
         <div class="form-group">
-          <label for="nome">Nome completo *</label>
-          <input type="text" id="nome" name="nome" required placeholder="Seu nome" autocomplete="name" />
+          <div class="phone-field">
+            <select id="ddi" name="ddi" aria-label="Código do país (DDI)">
+              <option value="+55" selected>🇧🇷 BR</option>
+              <option value="+1">🇺🇸 US</option>
+              <option value="+351">🇵🇹 PT</option>
+              <option value="+44">🇬🇧 UK</option>
+              <option value="+34">🇪🇸 ES</option>
+              <option value="+353">🇮🇪 IE</option>
+              <option value="+49">🇩🇪 DE</option>
+              <option value="+61">🇦🇺 AU</option>
+              <option value="">Outro</option>
+            </select>
+            <input type="tel" id="telefone" name="telefone" required aria-label="Telefone" placeholder="Telefone"
+              autocomplete="tel-national" />
+          </div>
         </div>
 
-        <div class="form-row">
-          <div class="form-group">
-            <label for="whatsapp">WhatsApp *</label>
-            <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(11) 99999-9999" autocomplete="tel" />
-          </div>
-
-          <div class="form-group">
-            <label for="email">E-mail *</label>
-            <input type="email" id="email" name="email" required placeholder="voce@email.com" autocomplete="email" />
+        <div class="form-group">
+          <div class="input-with-icon">
+            <svg class="input-with-icon__svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <line x1="12" y1="2" x2="12" y2="22" />
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
+            <input type="text" id="patrimonio" name="patrimonio" aria-label="Qual seu Patrimônio investido?"
+              placeholder="Qual seu Patrimônio investido?" />
           </div>
         </div>
 
-        <div class="form-row">
-          <div class="form-group">
-            <label for="patrimonio">Patrimônio investido</label>
-            <select id="patrimonio" name="patrimonio">
-              <option value="ate-100k">R$ 50 mil a R$ 100 mil</option>
-              <option value="100k-300k">R$ 100 mil a R$ 300 mil</option>
-              <option value="300k-1m">R$ 300 mil a R$ 1 milhão</option>
-              <option value="acima-1m">Acima de R$ 1 milhão</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="objetivo">Principal objetivo</label>
-            <select id="objetivo" name="objetivo">
-              <option value="organizar-carteira">Organizar e otimizar carteira</option>
-              <option value="comecar-investir">Começar a investir com método</option>
-              <option value="independencia">Independência financeira / aposentadoria</option>
-              <option value="protecao">Proteção patrimonial e diversificação</option>
-            </select>
+        <div class="form-group">
+          <div class="input-with-icon">
+            <svg class="input-with-icon__svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <rect x="2" y="6" width="20" height="12" rx="2" />
+              <circle cx="12" cy="12" r="2" />
+              <path d="M6 12h.01M18 12h.01" />
+            </svg>
+            <input type="text" id="renda_mensal" name="renda_mensal" aria-label="Qual a sua renda mensal?"
+              placeholder="Qual a sua renda mensal?" />
           </div>
         </div>
 
@@ -604,7 +632,7 @@
       <span aria-hidden="true">•</span>
       <span>Desenvolvido por J.Guilherme Ruys</span>
       <span aria-hidden="true">•</span>
-      <span class="footer__version">v1.8</span>
+      <span class="footer__version">v1.9</span>
     </div>
   </footer>
 

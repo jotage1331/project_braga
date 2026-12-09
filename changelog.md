@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9 — 08/12/2026
+- Atualizado o Hero para formato full-bleed 16:9 com nova foto, enquadramento responsivo (mobile/desktop) e novo favicon `LB`
+- Reformulado o formulário do modal de agendamento com ícones internos, seletor compacto de DDI (`🇧🇷 BR`), máscara de telefone por país e auto-formatação em `R$` para patrimônio investido e renda mensal
+- Revisados ortografia e pontuação da seção *Sobre mim*
+
 ## v1.5 — 28/11/2026
 - Adicionado efeito fade lateral suave na foto do Hero (`#inicio`) integrando a imagem ao fundo verde-oliva sem corte seco (#9)
 - Centralizado o eyebrow *"Passo a Passo"* no topo de *Como funciona na prática* e alinhado o título com a etapa `01`
