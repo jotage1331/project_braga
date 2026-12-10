@@ -1900,7 +1900,12 @@ body {
 }
 
 /* Seções escuras (Sobre mim e Como funciona) em Olive Green sólido elegante */
-#sobre,
+#sobre {
+    background-color: #0b0d0c;
+    /* ou #000000 para preto puro */
+    background-image: none;
+}
+
 #como-funciona {
     background-color: var(--olive-deep);
     background-image: none;
@@ -2613,5 +2618,355 @@ body {
 
     .hero .hero__actions {
         justify-content: center;
+    }
+}
+
+/* ==========================================================================
+   Tema Preto Degradê com Cinza Grafite (Substitui o Verde-Oliva)
+   ========================================================================== */
+:root {
+    --color-bg: #111214;
+    --color-bg-alt: #1b1d21;
+    --color-text-muted: #b8bcc4;
+    --paper-ink: #141518;
+    --paper-muted: #4b4f56;
+    --olive-deep: #141518;
+}
+
+/* Hero (Desktop e Mobile) */
+.hero {
+    background: linear-gradient(135deg, #0b0c0e 0%, #1c1f24 58%, #282c33 100%);
+}
+
+/* Sobre mim: degradê preto -> cinza grafite */
+#sobre {
+    background-color: #111214;
+    background-image: linear-gradient(135deg, #0b0c0e 0%, #1b1e23 55%, #272b32 100%);
+}
+
+/* Como funciona: degradê preto/grafite fundindo com a paisagem à direita */
+#como-funciona {
+    background-color: #111214;
+    background-image:
+        linear-gradient(90deg,
+            #0c0d0f 0%,
+            rgba(22, 24, 28, 0.92) 48%,
+            rgba(34, 37, 43, 0.72) 68%,
+            rgba(22, 24, 28, 0.2) 100%),
+        url("../images/paisagem-etapas.jpg");
+}
+
+/* Banner de agendamento final */
+#agendar .cta-banner {
+    background: linear-gradient(135deg, #0c0d0f 0%, #1e2126 60%, #2a2e35 100%);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+#agendar .cta-banner p {
+    color: #c5c9d0;
+}
+
+/* Navbar glass, botão sanduíche e dropdown em grafite translúcido */
+.navbar.is-scrolled {
+    background-color: rgba(16, 17, 20, 0.8);
+}
+
+.navbar__toggle {
+    background-color: rgba(16, 17, 20, 0.74);
+}
+
+.navbar__menu {
+    background-color: rgba(18, 20, 24, 0.94);
+}
+
+@media (min-width: 768px) {
+    .navbar__menu {
+        background-color: rgba(18, 20, 24, 0.78);
+    }
+}
+
+/* Overlay da foto no Hero mobile em preto/grafite */
+@media (max-width: 899px) {
+    .hero {
+        background: #0e0f12;
+    }
+
+    .hero .hero__media::after {
+        background: linear-gradient(to top,
+                rgba(12, 13, 15, 0.95) 0%,
+                rgba(20, 22, 26, 0.55) 42%,
+                rgba(12, 13, 15, 0.1) 72%,
+                rgba(12, 13, 15, 0.35) 100%);
+    }
+}
+
+/* Rodapé preto grafite */
+.footer {
+    background: linear-gradient(180deg, #111215 0%, #090a0c 100%);
+}
+
+/* ==========================================================================
+   Hero Tipográfico Puro (Ultra Clean — Preto Degradê Grafite)
+   ========================================================================== */
+.hero {
+    position: relative;
+    min-height: auto;
+    padding: 7.5rem 0 5.5rem;
+    display: block;
+    background-color: #0e0f12;
+    background-image:
+        radial-gradient(ellipse 65% 55% at 50% 0%, rgba(212, 175, 104, 0.1) 0%, transparent 70%),
+        linear-gradient(160deg, #0b0c0e 0%, #191c21 55%, #23272e 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero .container.hero__grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    min-height: 0;
+    max-width: 820px;
+    padding: 0 1.25rem;
+}
+
+.hero__text {
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero__text h1 {
+    font-size: clamp(2.1rem, 5vw, 3.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    max-width: 760px;
+    text-shadow: none;
+}
+
+.hero__subtitle {
+    font-size: clamp(1rem, 1.8vw, 1.18rem);
+    max-width: 580px;
+    margin: 0 auto 2.25rem;
+    color: #b8bcc4;
+}
+
+.hero__actions {
+    justify-content: center;
+}
+
+@media (min-width: 900px) {
+    .hero {
+        padding: 9rem 0 6.5rem;
+    }
+
+    .hero__text {
+        padding: 0;
+    }
+}
+
+/* ==========================================================================
+   Tabela Comparativa Editorial (#consultoria — Opção 1)
+   ========================================================================== */
+.compare-table {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1rem;
+}
+
+.compare-table__head {
+    display: none;
+}
+
+.compare-table__row {
+    display: grid;
+    background-color: #ffffff;
+    border: 1px solid rgba(20, 21, 24, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(20, 21, 24, 0.05);
+}
+
+.compare-table__cell {
+    padding: 1rem 1.25rem;
+    font-size: 0.94rem;
+    line-height: 1.5;
+}
+
+.compare-table__label {
+    font-weight: 700;
+    color: #141518;
+    background-color: #f5f4ef;
+    border-bottom: 1px solid rgba(20, 21, 24, 0.07);
+}
+
+.compare-table__pro {
+    color: #141518;
+    font-weight: 500;
+    position: relative;
+    padding-left: 2.3rem;
+}
+
+.compare-table__pro::before {
+    content: "✓";
+    position: absolute;
+    left: 1.15rem;
+    top: 1rem;
+    color: #15803d;
+    font-weight: 700;
+}
+
+.compare-table__con {
+    color: #6b7078;
+    background-color: #faf9f6;
+    border-top: 1px solid rgba(20, 21, 24, 0.06);
+    position: relative;
+    padding-left: 2.3rem;
+}
+
+.compare-table__con::before {
+    content: "✕";
+    position: absolute;
+    left: 1.15rem;
+    top: 1rem;
+    color: #b91c1c;
+    font-weight: 700;
+    opacity: 0.7;
+}
+
+.compare-mobile-tag {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #8c6d32;
+    margin-bottom: 0.2rem;
+}
+
+.compare-table__con .compare-mobile-tag {
+    color: #8a8f98;
+}
+
+/* Desktop: tabela editorial limpa em 3 colunas com destaque central */
+@media (min-width: 768px) {
+    .compare-table {
+        gap: 0;
+        background-color: transparent;
+    }
+
+    .compare-mobile-tag {
+        display: none;
+    }
+
+    .compare-table__head {
+        display: grid;
+    }
+
+    .compare-table__row {
+        grid-template-columns: 0.75fr 1.2fr 1.05fr;
+        background-color: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        border-bottom: 1px solid rgba(20, 21, 24, 0.1);
+        overflow: visible;
+    }
+
+    .compare-table__row:last-child {
+        border-bottom: none;
+    }
+
+    .compare-table__cell {
+        padding: 1.35rem 1.5rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .compare-table__label {
+        background-color: transparent;
+        border-bottom: none;
+        padding-left: 0;
+        font-size: 0.95rem;
+        letter-spacing: -0.01em;
+    }
+
+    .compare-table__pro {
+        background-color: #ffffff;
+        padding-left: 2.6rem;
+        box-shadow: 0 12px 30px rgba(20, 21, 24, 0.05);
+    }
+
+    .compare-table__pro::before {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 1.25rem;
+    }
+
+    .compare-table__head .compare-table__pro {
+        background: linear-gradient(135deg, #111214 0%, #23262c 100%);
+        color: #ffffff;
+        border-top: 3px solid var(--color-accent);
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
+        padding-left: 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.15rem;
+    }
+
+    .compare-table__head .compare-table__pro::before,
+    .compare-table__head .compare-table__con::before {
+        display: none;
+    }
+
+    .compare-table__head .compare-table__pro span {
+        font-weight: 700;
+        font-size: 1rem;
+    }
+
+    .compare-table__head .compare-table__pro small {
+        color: var(--color-accent);
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+    }
+
+    .compare-table__row:last-child .compare-table__pro {
+        border-bottom-left-radius: 16px;
+        border-bottom-right-radius: 16px;
+    }
+
+    .compare-table__con {
+        background-color: transparent;
+        border-top: none;
+        padding-left: 2.6rem;
+    }
+
+    .compare-table__con::before {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 1.25rem;
+    }
+
+    .compare-table__head .compare-table__con {
+        padding-left: 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.15rem;
+    }
+
+    .compare-table__head .compare-table__con span {
+        font-weight: 600;
+        color: #5c616a;
+    }
+
+    .compare-table__head .compare-table__con small {
+        font-size: 0.78rem;
+        color: #8a8f98;
     }
 }

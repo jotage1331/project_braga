@@ -45,9 +45,7 @@
     <section class="hero" id="inicio">
       <div class="container hero__grid">
         <div class="hero__text">
-          <!-- <span class="badge"> 
-            Consultor de Investimentos
-          </span> -->
+          <span class="badge">Consultor de Investimentos</span>
           <h1>Leonardo Braga</h1>
           <p class="hero__subtitle">
             Gestão estratégica do seu patrimônio, sem conflito de interesses.
@@ -66,10 +64,12 @@
           </div>
         </div>
 
+        <!--
         <div class="hero__media">
           <img src="images/hero-test-16x9.jpg" alt="Leonardo Braga — Consultor de Investimentos" class="hero__photo" />
         </div>
-
+        -->
+      </div>
     </section>
 
     <!-- 3. O que é a Consultoria & Diferencial -->
@@ -85,26 +85,71 @@
           </p>
         </div>
 
-        <div class="comparison-grid">
-          <article class="card card--highlight">
-            <h3>Consultoria Independente (Fee-Based)</h3>
-            <ul class="check-list">
-              <li>Remuneração 100% transparente e alinhada ao cliente</li>
-              <li>Recomendações livres de conflito de interesses</li>
-              <li>Visão completa do patrimônio (nacional e internacional)</li>
-              <li>Todas as taxas que você pagaria em comissão por produtos devolvidas diretamente a você</li>
-            </ul>
-          </article>
+        <div class="compare-table" role="table" aria-label="Comparativo entre Consultoria Independente e Modelo Tradicional">
+          <!-- Cabeçalho (visível no desktop) -->
+          <div class="compare-table__row compare-table__head" role="row">
+            <div class="compare-table__cell compare-table__label" role="columnheader">Critério</div>
+            <div class="compare-table__cell compare-table__pro" role="columnheader">
+              <span>Consultoria Independente</span>
+              <small>Modelo Fee-Based</small>
+            </div>
+            <div class="compare-table__cell compare-table__con" role="columnheader">
+              <span>Modelo Tradicional</span>
+              <small>Comissionado</small>
+            </div>
+          </div>
 
-          <article class="card card--muted">
-            <h3>Modelo Tradicional (Comissionado)</h3>
-            <ul class="cross-list">
-              <li>Remuneração oculta embutida nos produtos vendidos</li>
-              <li>Incentivo para girar a carteira ou oferecer produtos caros</li>
-              <li>Foco limitado aos produtos da própria instituição</li>
-              <li>Pouco acompanhamento estratégico de longo prazo</li>
-            </ul>
-          </article>
+          <!-- Linha 1 -->
+          <div class="compare-table__row" role="row">
+            <div class="compare-table__cell compare-table__label" role="rowheader">Remuneração</div>
+            <div class="compare-table__cell compare-table__pro" role="cell">
+              <strong class="compare-mobile-tag">Consultoria Independente</strong>
+              100% transparente e alinhada ao cliente
+            </div>
+            <div class="compare-table__cell compare-table__con" role="cell">
+              <strong class="compare-mobile-tag">Modelo Tradicional</strong>
+              Oculta e embutida nos produtos vendidos
+            </div>
+          </div>
+
+          <!-- Linha 2 -->
+          <div class="compare-table__row" role="row">
+            <div class="compare-table__cell compare-table__label" role="rowheader">Alinhamento</div>
+            <div class="compare-table__cell compare-table__pro" role="cell">
+              <strong class="compare-mobile-tag">Consultoria Independente</strong>
+              Recomendações livres de conflito de interesses
+            </div>
+            <div class="compare-table__cell compare-table__con" role="cell">
+              <strong class="compare-mobile-tag">Modelo Tradicional</strong>
+              Incentivo para girar a carteira ou oferecer produtos caros
+            </div>
+          </div>
+
+          <!-- Linha 3 -->
+          <div class="compare-table__row" role="row">
+            <div class="compare-table__cell compare-table__label" role="rowheader">Abrangência</div>
+            <div class="compare-table__cell compare-table__pro" role="cell">
+              <strong class="compare-mobile-tag">Consultoria Independente</strong>
+              Visão completa do patrimônio (nacional e internacional)
+            </div>
+            <div class="compare-table__cell compare-table__con" role="cell">
+              <strong class="compare-mobile-tag">Modelo Tradicional</strong>
+              Foco limitado aos produtos da própria instituição
+            </div>
+          </div>
+
+          <!-- Linha 4 -->
+          <div class="compare-table__row" role="row">
+            <div class="compare-table__cell compare-table__label" role="rowheader">Comissões e Taxas</div>
+            <div class="compare-table__cell compare-table__pro" role="cell">
+              <strong class="compare-mobile-tag">Consultoria Independente</strong>
+              Todas as taxas de comissão devolvidas diretamente a você
+            </div>
+            <div class="compare-table__cell compare-table__con" role="cell">
+              <strong class="compare-mobile-tag">Modelo Tradicional</strong>
+              Retidas pela instituição, com pouco acompanhamento de longo prazo
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -146,6 +191,12 @@
               <strong>Mackenzie</strong>
               <span class="credential-item__desc">Gestor Financeiro</span>
             </div>
+            <div class="credential-item">
+              <span class="credential-item__label">Especialização</span>
+              <strong>Faculdade HUB</strong>
+              <span class="credential-item__desc">Investimentos e alocação de ativos</span>
+            </div>
+
           </div>
         </div>
       </div>
