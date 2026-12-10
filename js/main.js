@@ -170,9 +170,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // 5. Animação suave ao rolar a página (Scroll Reveal)
     // =========================================================================
     const revealElements = document.querySelectorAll(
-        ".section__header, .card, .step-card, .faq-item, .about__media, .about__content, .varos-stat"
+        ".section__header, .card, .compare-table, .step-card, .faq-item, .about__media, .about__content, .varos-stat"
     );
-
     if ("IntersectionObserver" in window) {
         const observer = new IntersectionObserver(
             (entries, obs) => {
