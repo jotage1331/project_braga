@@ -1829,6 +1829,7 @@ body {
 .footer__meta {
     margin-top: 0.85rem;
     padding-top: 0;
+    text-align: center;
 }
 
 /* ==========================================================================
@@ -2749,10 +2750,10 @@ body {
     min-height: auto;
     padding: 7.5rem 0 5.5rem;
     display: block;
-    background-color: #0e0f12;
+    background-color: #08090b;
     background-image:
-        radial-gradient(ellipse 65% 55% at 50% 0%, rgba(212, 175, 104, 0.1) 0%, transparent 70%),
-        linear-gradient(160deg, #0b0c0e 0%, #191c21 55%, #23272e 100%);
+        radial-gradient(ellipse 65% 55% at 50% 0%, rgba(212, 175, 104, 0.08) 0%, transparent 70%),
+        linear-gradient(160deg, #060708 0%, #050506 55%, #171a1f 100%);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -2972,17 +2973,24 @@ body {
     border-bottom-right-radius: 16px;
 }
 
-/* Desktop: centralizado em 2 colunas sem scroll horizontal */
+/* Desktop: 3 colunas (títulos à esquerda + 2 colunas comparativas) */
 @media (min-width: 768px) {
     .compare-table {
+        max-width: 1000px;
         overflow-x: visible;
         padding-bottom: 0;
-        border-radius: 16px;
-        box-shadow: 0 18px 42px rgba(20, 21, 24, 0.07);
+    }
+
+    .compare-table__cell.compare-table__label {
+        display: flex;
+        font-weight: 700;
+        color: var(--paper-ink);
+        padding-left: 0;
+        padding-right: 1.5rem;
     }
 
     .compare-table__row {
-        grid-template-columns: 1.05fr 1fr;
+        grid-template-columns: 185px 1.05fr 1fr;
         min-width: 0;
     }
 
