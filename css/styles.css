@@ -3037,14 +3037,9 @@ body {
     }
 }
 
-@media (min-width: 768px) {
-    .only-desktop {
-        display: inline;
-    }
-
-    .only-mobile {
-        display: none;
-    }
+/* Utilitários de texto responsivo (Mobile vs Desktop >= 768px) */
+.only-desktop {
+    display: none;
 }
 
 @media (min-width: 768px) {
