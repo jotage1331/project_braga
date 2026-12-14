@@ -274,7 +274,7 @@ a {
 
 .section__header {
     max-width: 640px;
-    margin: 0 auto 3rem;
+    margin: 0 auto 2rem;
     text-align: center;
 }
 
@@ -1470,7 +1470,7 @@ body {
 }
 
 #faq {
-    padding: 2.5rem 0;
+    padding: 1.5rem 0;
 }
 
 #faq .section__header {
@@ -1502,10 +1502,6 @@ body {
 }
 
 @media (max-width: 767px) {
-    #faq {
-        padding: 2rem 0;
-    }
-
     #faq .section__header {
         margin-bottom: 1rem;
     }
