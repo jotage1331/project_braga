@@ -1,5 +1,15 @@
 # Changelog
 
+# Changelog
+
+## v2.0 — 14/12/2026
+- Novo tema Preto/Grafite com detalhes em dourado e Hero tipográfica escura
+- Tabela comparativa editorial (`#consultoria`) com ícones SVG próprios, títulos no desktop e textos adaptados para mobile
+- Substituído o ícone da CVM pela logo oficial (`images/logos/cvm.svg`) na seção Varos
+- Favicon minimalista `LB` transparente em cinza para temas claro e escuro
+- Padronizados os espaçamentos verticais das seções, rodapé compacto em duas linhas e cache busting (`?v=2.0`)
+
+
 ## v1.9 — 08/12/2026
 - Atualizado o Hero para formato full-bleed 16:9 com nova foto, enquadramento responsivo (mobile/desktop) e novo favicon `LB`
 - Reformulado o formulário do modal de agendamento com ícones internos, seletor compacto de DDI (`🇧🇷 BR`), máscara de telefone por país e auto-formatação em `R$` para patrimônio investido e renda mensal
